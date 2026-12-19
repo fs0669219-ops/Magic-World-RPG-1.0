@@ -141,5 +141,51 @@
   </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
+
+<div id="authModal" class="auth-modal">
+    <div class="auth-box">
+
+        <button class="auth-close" onclick="fecharAuth()">×</button>
+
+        <h2 id="authTitle">Abra seu grimório</h2>
+        <p id="authDescription">Sua aventura começa aqui.</p>
+
+        <form id="cadastroForm">
+            <input id="nome" type="text"
+                placeholder="Nome do jogador" required>
+
+            <input id="emailCadastro" type="email"
+                placeholder="Seu e-mail" required>
+
+            <input id="senhaCadastro" type="password"
+                placeholder="Crie sua senha (mínimo 8 caracteres)"
+                minlength="8" required>
+
+            <input id="confirmarSenha" type="password"
+                placeholder="Confirme sua senha"
+                minlength="8" required>
+
+            <button type="submit">CRIAR MINHA CONTA ✦</button>
+        </form>
+
+        <form id="loginForm" style="display:none">
+            <input id="emailLogin" type="email"
+                placeholder="Seu e-mail" required>
+
+            <input id="senhaLogin" type="password"
+                placeholder="Sua senha" required>
+
+            <button type="submit">ENTRAR NO MUNDO</button>
+        </form>
+
+        <p id="authMessage"></p>
+
+        <p id="authSwitch">
+            Já possui uma conta?
+            <a href="#" onclick="abrirLogin(); return false;">Entrar</a>
+        </p>
+    </div>
+</div>
+
 </body>
 </html>
