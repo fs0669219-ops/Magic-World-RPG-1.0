@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10152a">
+  <meta name="description" content="Magic World RPG — explore quatro reinos, descubra magias e escreva sua própria aventura.">
+  <title>Magic World RPG | Sua aventura começa aqui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Magic World RPG - início">
+      <span class="brand-mark">✦</span><span>MAGIC <b>WORLD</b><small>ROLE-PLAYING GAME</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a>
+      <a href="#reinos">Reinos</a>
+      <a href="#mundo">O mundo</a>
+      <a href="#magia">Magias</a>
+    </nav>
+    <a class="top-cta" href="#reinos">Explorar <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> UM MUNDO. QUATRO REINOS. INFINITAS HISTÓRIAS.</div>
+        <h1>MAGIC<br><em>WORLD</em></h1>
+        <p class="hero-subtitle">Sua jornada começa onde a magia encontra o desconhecido.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#reinos">Começar aventura <span>→</span></a>
+          <a class="button button-ghost" href="#mundo">Conhecer o mundo</a>
+        </div>
+        <div class="hero-note"><span class="spark">✧</span> Escolha seu caminho. Descubra seu destino.</div>
+      </div>
+      <a class="scroll-cue" href="#reinos"><span></span> DESLIZE PARA EXPLORAR</a>
+    </section>
+
+    <section class="section realms-section" id="reinos">
+      <div class="section-heading">
+        <div class="eyebrow">✦ ESCOLHA SEU DESTINO ✦</div>
+        <h2>Quatro reinos,<br><em>quatro essências.</em></h2>
+        <p>Cada reino guarda uma cultura, uma história e mistérios que esperam para ser descobertos.</p>
+      </div>
+      <div class="realm-grid">
+        <button class="realm-card clover" data-realm="clover">
+          <span class="realm-art"><img src="assets/reinos/clover/brasao-clover.webp" alt="Brasão do Reino Clover"></span>
+          <span class="realm-name">CLOVER</span><span class="realm-sub">O reino dos trevos</span>
+          <span class="realm-enter">Descobrir reino <b>↗</b></span>
+        </button>
+        <button class="realm-card diamond" data-realm="diamond">
+          <span class="realm-art"><img src="assets/reinos/diamond/brasao-diamond.webp" alt="Brasão do Reino Diamond"></span>
+          <span class="realm-name">DIAMOND</span><span class="realm-sub">O reino dos diamantes</span>
+          <span class="realm-enter">Descobrir reino <b>↗</b></span>
+        </button>
+        <button class="realm-card heart" data-realm="heart">
+          <span class="realm-art"><img src="assets/reinos/heart/brasao-heart.webp" alt="Brasão do Reino Heart"></span>
+          <span class="realm-name">HEART</span><span class="realm-sub">O reino dos corações</span>
+          <span class="realm-enter">Descobrir reino <b>↗</b></span>
+        </button>
+        <button class="realm-card spade" data-realm="spade">
+          <span class="realm-art"><img src="assets/reinos/spade/brasao-spade.webp" alt="Brasão do Reino Spade"></span>
+          <span class="realm-name">SPADE</span><span class="realm-sub">O reino das espadas</span>
+          <span class="realm-enter">Descobrir reino <b>↗</b></span>
+        </button>
+      </div>
+      <p class="realm-hint">Selecione um brasão para conhecer a identidade de cada reino.</p>
+    </section>
+
+    <section class="world-section" id="mundo">
+      <div class="world-copy">
+        <div class="eyebrow">✦ UM UNIVERSO PARA EXPLORAR ✦</div>
+        <h2>Além dos mapas,<br><em>existem lendas.</em></h2>
+        <p> atravesse florestas encantadas, visite cidades distantes e descubra lugares onde a magia faz parte da vida cotidiana.</p>
+        <a class="text-link" href="#magia">Descobrir a magia <span>→</span></a>
+      </div>
+      <div class="world-gallery">
+        <article class="world-tile tile-castle"><img src="assets/cenarios/castelo-magico.webp" alt="Castelo mágico sob o céu noturno"><div><span>01 / LUGARES</span><h3>Castelos mágicos</h3></div></article>
+        <article class="world-tile tile-forest"><img src="assets/cenarios/floresta-encantada.webp" alt="Floresta encantada com cogumelos"><div><span>02 / NATUREZA</span><h3>Florestas encantadas</h3></div></article>
+        <article class="world-tile tile-city"><img src="assets/cenarios/cidade-oriental.webp" alt="Cidade oriental cercada por árvores"><div><span>03 / CIVILIZAÇÕES</span><h3>Cidades distantes</h3></div></article>
+      </div>
+    </section>
+
+    <section class="magic-section" id="magia">
+      <div class="magic-book-wrap"><img src="assets/magias/grimorio-verde.webp" alt="Grimório verde com detalhes dourados"></div>
+      <div class="magic-copy">
+        <div class="eyebrow">✦ CONHECIMENTO ANTIGO ✦</div>
+        <h2>O poder está<br><em>nas suas mãos.</em></h2>
+        <p>Abra seu grimório, estude os mistérios arcanos e descubra o potencial da magia. Cada feitiço pode mudar o rumo da sua aventura.</p>
+        <div class="magic-tags"><span>✧ Grimórios</span><span>✧ Feitiços</span><span>✧ Descobertas</span></div>
+        <button class="button button-gold" id="spellButton">Abrir grimório <span>↗</span></button>
+      </div>
+    </section>
+
+    <section class="character-section">
+      <div class="character-preview"><img src="assets/personagens/personagem-base.webp" alt="Personagem em estilo pixel art"></div>
+      <div class="character-copy">
+        <div class="eyebrow">✦ SUA HISTÓRIA, SUAS ESCOLHAS ✦</div>
+        <h2>Crie sua própria<br><em>lenda.</em></h2>
+        <p>Este é o primeiro modelo visual do personagem. A personalização de aparência, roupas e acessórios será desenvolvida na próxima etapa.</p>
+        <span class="coming-soon">SISTEMA DE PERSONAGEM · EM DESENVOLVIMENTO</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">✦</span><span>MAGIC <b>WORLD</b><small>ROLE-PLAYING GAME</small></span></a>
+    <p>Um mundo de possibilidades espera por você.</p>
+    <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+    <small class="copyright">© 2026 Magic World RPG · Projeto em desenvolvimento</small>
+  </footer>
+
+  <dialog id="realmDialog" class="realm-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Fechar">×</button>
+    <div class="dialog-emblem"><img id="dialogImage" src="" alt=""></div>
+    <div class="eyebrow">CONHEÇA O REINO</div>
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogText"></p>
+    <small>Mais informações sobre este reino serão adicionadas durante o desenvolvimento.</small>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
